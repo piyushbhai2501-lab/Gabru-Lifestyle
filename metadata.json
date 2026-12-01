@@ -1,0 +1,6 @@
+{
+  "name": "Gabru LifeStyle",
+  "description": "Contemporary Indian fashion retail and curated clothing showroom in Jobner, Rajasthan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
